@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <payment>
+            <vid876_paypal>
+                <active>0</active>
+                <title>PayPal Sandbox</title>
+                <model>Vid876PaypalMethod</model>
+                <payment_action>order</payment_action>
+                <order_status>pending_payment</order_status>
+                <can_initialize>1</can_initialize>
+                <can_use_checkout>1</can_use_checkout>
+                <can_use_internal>0</can_use_internal>
+                <can_use_for_multishipping>0</can_use_for_multishipping>
+                <is_gateway>1</is_gateway>
+                <sort_order>25</sort_order>
+                <client_secret backend_model="Magento\Config\Model\Config\Backend\Encrypted"/>
+            </vid876_paypal>
+        </payment>
+    </default>
+</config>

@@ -1,0 +1,15 @@
+# Only the module, its installable package and repository documentation are shared.
+/*
+!/.gitignore
+!/README.md
+!/Vid876-PaypalSandbox/
+!/Vid876-PaypalSandbox.zip
+
+.env
+.env.*
+auth.json
+*.pem
+*.key
+*.log
+vendor/
+node_modules/
